@@ -1,0 +1,284 @@
+/* ===================================================================
+   layout.css — app shell, sidebar, topbar, content grid, responsive
+   =================================================================== */
+
+/* ---------- App shell ---------- */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.main-content {
+  flex: 1;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ---------- Sidebar (the one bold element) ---------- */
+.sidebar {
+  width: var(--sidebar-width);
+  flex-shrink: 0;
+  background: var(--brand);
+  color: var(--brand-ink);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 0;
+}
+
+.sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 24px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  margin-bottom: 16px;
+}
+
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius);
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 12px;
+  flex: 1;
+}
+
+.sidebar__link {
+  color: rgba(234,242,240,0.8);
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.sidebar__link:hover {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  text-decoration: none;
+}
+
+.sidebar__link--active {
+  background: rgba(255,255,255,0.14);
+  color: #fff;
+}
+
+.sidebar__logout {
+  margin: 16px 12px 0;
+  padding: 10px 12px;
+  color: rgba(234,242,240,0.65);
+  font-size: 0.85rem;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding-top: 16px;
+}
+
+.sidebar__logout:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ---------- Topbar ---------- */
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 24px 32px 0;
+}
+
+.topbar__subtitle {
+  color: var(--ink-muted);
+  font-size: 0.88rem;
+  margin-top: 4px;
+}
+
+.topbar__user {
+  text-align: right;
+}
+
+.topbar__user-name {
+  display: block;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.topbar__user-role {
+  display: block;
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+}
+
+/* ---------- Summary grid (dashboard, billing) ---------- */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+/* ---------- Staff directory grid ---------- */
+.staff-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+/* ---------- Bar chart (reports, CSS-only) ---------- */
+.bar-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+}
+
+.bar-chart__row {
+  display: grid;
+  grid-template-columns: 140px 1fr 48px;
+  align-items: center;
+  gap: 12px;
+}
+
+.bar-chart__label {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.bar-chart__track {
+  height: 10px;
+  background: var(--bg);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.bar-chart__fill {
+  height: 100%;
+  background: var(--brand);
+  border-radius: 2px;
+}
+
+.bar-chart__value {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 18px 32px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.site-footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.site-footer__brand .brand-mark {
+  width: 24px;
+  height: 24px;
+  font-size: 0.65rem;
+  background: var(--brand);
+}
+
+.site-footer__links {
+  display: flex;
+  gap: 18px;
+}
+
+.site-footer__emergency {
+  font-weight: 600;
+  color: var(--warn);
+}
+
+.site-footer--auth {
+  justify-content: center;
+  gap: 24px;
+  border-top: none;
+  background: transparent;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px) {
+  .app-shell {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 16px;
+    overflow-x: auto;
+  }
+  .sidebar__brand {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding: 0 16px 0 0;
+  }
+  .sidebar__nav {
+    flex-direction: row;
+    padding: 0;
+  }
+  .sidebar__logout {
+    margin: 0 0 0 12px;
+    border-top: none;
+    padding-top: 10px;
+  }
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 20px 0;
+  }
+  .topbar__user {
+    text-align: left;
+  }
+  .main-content {
+    padding: 20px;
+  }
+  .bar-chart__row {
+    grid-template-columns: 100px 1fr 40px;
+  }
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+}

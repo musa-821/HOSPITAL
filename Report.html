@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports · Amani General Hospital</title>
+   <link rel="stylesheet" href="Base.css">
+  <link rel="stylesheet" href="Layout.css">
+  <link rel="stylesheet" href="Component.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">Amani General</span>
+      </div>
+      <nav class="sidebar__nav" aria-label="Main navigation">
+       <a href="Dashbord.html" class="sidebar__link">Dashboard</a>
+        <a href="Patient.html" class="sidebar__link">Patients</a>
+        <a href="Appointment.html" class="sidebar_link sidebar_link--active">Appointments</a>
+        <a href="Staff.html" class="sidebar__link">Staff</a>
+        <a href="Billing.html" class="sidebar__link">Billing</a>
+        <a href="Report.html" class="sidebar__link">Reports</a>
+      </nav>
+      <a href="index.html" class="sidebar__logout">Log out</a>
+    </aside>
+
+    <div class="app-main">
+
+      <header class="topbar">
+        <div>
+          <h1 class="topbar__title">Reports</h1>
+          <p class="topbar__subtitle">May 2026 overview</p>
+        </div>
+        <div class="topbar__user">
+          <span class="topbar__user-name">Dr. Musa Hussein</span>
+          <span class="topbar__user-role">Administrator</span>
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <section class="panel" aria-label="Patients by department">
+          <div class="panel__header">
+            <h2>Patients seen by department</h2>
+          </div>
+          <div class="bar-chart" role="img" aria-label="Bar chart of patients seen per department in May 2026">
+            <div class="bar-chart__row">
+              <span class="bar-chart__label">General Medicine</span>
+              <div class="bar-chart_track"><div class="bar-chart_fill" style="width: 92%;"></div></div>
+              <span class="bar-chart__value">412</span>
+            </div>
+            <div class="bar-chart__row">
+              <span class="bar-chart__label">Pediatrics</span>
+              <div class="bar-chart_track"><div class="bar-chart_fill" style="width: 68%;"></div></div>
+              <span class="bar-chart__value">305</span>
+            </div>
+            <div class="bar-chart__row">
+              <span class="bar-chart__label">Cardiology</span>
+              <div class="bar-chart_track"><div class="bar-chart_fill" style="width: 41%;"></div></div>
+              <span class="bar-chart__value">184</span>
+            </div>
+            <div class="bar-chart__row">
+              <span class="bar-chart__label">Orthopedics</span>
+              <div class="bar-chart_track"><div class="bar-chart_fill" style="width: 31%;"></div></div>
+              <span class="bar-chart__value">139</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Monthly revenue summary">
+          <div class="panel__header">
+            <h2>Revenue summary</h2>
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Month</th>
+                <th>Billed</th>
+                <th>Collected</th>
+                <th>Collection rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>May 2026</td>
+                <td>KES 842,000</td>
+                <td>KES 655,600</td>
+                <td>78%</td>
+              </tr>
+              <tr>
+                <td>April 2026</td>
+                <td>KES 791,000</td>
+                <td>KES 668,000</td>
+                <td>84%</td>
+              </tr>
+              <tr>
+                <td>March 2026</td>
+                <td>KES 758,000</td>
+                <td>KES 611,000</td>
+                <td>81%</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <span class="brand-mark">AG</span>
+          <span>Amani General Hospital</span>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms of use</a>
+          <a href="#">Contact IT support</a>
+        </nav>
+        <p class="site-footer__emergency">Emergency line: +254 700 000 111</p>
+        <p class="site-footer__copyright">&copy; 2026 Amani General Hospital. All rights reserved.</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>

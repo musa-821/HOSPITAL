@@ -1,0 +1,102 @@
+/* ===================================================================
+   base.css — reset, design tokens, typography
+   =================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap');
+
+:root {
+  /* Color */
+  --ink: #1E2A28;
+  --ink-muted: #5B6B67;
+  --bg: #F0F2EE;
+  --surface: #FFFFFF;
+  --brand: #1F5C55;
+  --brand-light: #2F7A6F;
+  --brand-ink: #EAF2F0;
+  --warn: #B8722B;
+  --warn-bg: #F6EADC;
+  --ok: #3F7D4A;
+  --ok-bg: #E6EFE4;
+  --pending: #3A6B8A;
+  --pending-bg: #E3ECF2;
+  --border: #D9DDD6;
+
+  /* Type */
+  --font-heading: 'IBM Plex Serif', Georgia, serif;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --radius: 4px;
+  --sidebar-width: 236px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0;
+}
+
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.05rem; }
+h3 { font-size: 1rem; }
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+input, select, button {
+  font-size: 0.9rem;
+}
+
+/* Visible keyboard focus - accessibility floor */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--brand-light);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

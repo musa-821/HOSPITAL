@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billing · Amani General Hospital</title>
+  <link rel="stylesheet" href="Base.css">
+  <link rel="stylesheet" href="Layout.css">
+  <link rel="stylesheet" href="Component.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">Amani General</span>
+      </div>
+      <nav class="sidebar__nav" aria-label="Main navigation">
+       <a href="Dashbord.html" class="sidebar__link">Dashboard</a>
+        <a href="Patient.html" class="sidebar__link">Patients</a>
+        <a href="Appointment.html" class="sidebar_link sidebar_link--active">Appointments</a>
+        <a href="Staff.html" class="sidebar__link">Staff</a>
+        <a href="Billing.html" class="sidebar__link">Billing</a>
+        <a href="Report.html" class="sidebar__link">Reports</a>
+      </nav>
+      <a href="index.html" class="sidebar__logout">Log out</a>
+    </aside>
+
+    <div class="app-main">
+
+      <header class="topbar">
+        <div>
+          <h1 class="topbar__title">Billing</h1>
+          <p class="topbar__subtitle">May 2026 statement period</p>
+        </div>
+        <div class="topbar__user">
+          <span class="topbar__user-name">Dr. Musa Hussein</span>
+          <span class="topbar__user-role">Administrator</span>
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <section class="summary-grid" aria-label="Billing summary">
+          <article class="summary-card">
+            <span class="summary-card__label">Total billed</span>
+            <span class="summary-card__value">KES 842,000</span>
+            <span class="summary-card__trend">This month</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-card__label">Collected</span>
+            <span class="summary-card__value">KES 655,600</span>
+            <span class="summary-card__trend">78% of total</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-card__label">Outstanding</span>
+            <span class="summary-card__value">KES 186,400</span>
+            <span class="summary-card__trend">23 invoices</span>
+          </article>
+        </section>
+
+        <section class="panel" aria-label="Invoices">
+          <div class="panel__header">
+            <h2>Invoices</h2>
+            <button type="button" class="btn btn--primary">Generate invoice</button>
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Invoice ID</th>
+                <th>Patient</th>
+                <th>Date</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>INV-3311</td>
+                <td>Fatuma Ali</td>
+                <td>3 Jun 2026</td>
+                <td>KES 4,200</td>
+                <td><span class="status-badge status-badge--warn">Unpaid</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+              <tr>
+                <td>INV-3310</td>
+                <td>Grace Wanjiru</td>
+                <td>3 Jun 2026</td>
+                <td>KES 1,800</td>
+                <td><span class="status-badge status-badge--ok">Paid</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+              <tr>
+                <td>INV-3309</td>
+                <td>Samuel Mwangi</td>
+                <td>2 Jun 2026</td>
+                <td>KES 12,500</td>
+                <td><span class="status-badge status-badge--pending">Partial</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+              <tr>
+                <td>INV-3308</td>
+                <td>Peter Otieno</td>
+                <td>1 Jun 2026</td>
+                <td>KES 3,000</td>
+                <td><span class="status-badge status-badge--ok">Paid</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <span class="brand-mark">AG</span>
+          <span>Amani General Hospital</span>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms of use</a>
+          <a href="#">Contact IT support</a>
+        </nav>
+        <p class="site-footer__emergency">Emergency line: +254 700 000 111</p>
+        <p class="site-footer__copyright">&copy; 2026 Amani General Hospital. All rights reserved.</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>

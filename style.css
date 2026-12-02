@@ -1,0 +1,781 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0c0c0c;
+  color: #f5f1e8;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =====================================
+           VARIABLES
+        ===================================== */
+
+:root {
+  --black: #0c0c0c;
+  --dark: #141414;
+  --dark-light: #1b1b1b;
+  --gold: #c9a227;
+  --gold-light: #e1c766;
+  --cream: #f5f1e8;
+  --gray: #aaa;
+}
+
+/* =====================================
+           NAVIGATION
+        ===================================== */
+
+.navbar {
+  height: 85px;
+
+  padding: 0 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(12, 12, 12, 0.96);
+
+  border-bottom: 1px solid rgba(201, 162, 39, 0.25);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 1000;
+}
+
+.logo {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 28px;
+
+  font-weight: 600;
+
+  letter-spacing: 3px;
+
+  color: var(--gold);
+
+  line-height: 1;
+}
+
+.logo span {
+  display: block;
+
+  font-family: "Montserrat", sans-serif;
+
+  font-size: 8px;
+
+  letter-spacing: 5px;
+
+  text-align: center;
+
+  color: var(--cream);
+
+  margin-top: 5px;
+}
+
+.navbar nav {
+  display: flex;
+
+  gap: 35px;
+}
+
+.navbar nav a {
+  color: #ddd;
+
+  font-size: 11px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1.5px;
+
+  transition: 0.3s;
+}
+
+.navbar nav a:hover {
+  color: var(--gold);
+}
+
+.nav-button {
+  padding: 11px 20px;
+
+  border: 1px solid var(--gold);
+
+  color: var(--gold);
+
+  font-size: 10px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+
+  transition: 0.3s;
+}
+
+.nav-button:hover {
+  background: var(--gold);
+
+  color: var(--black);
+}
+
+/* =====================================
+           HERO
+        ===================================== */
+
+.hero {
+  min-height: 90vh;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 80px 7%;
+
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.45)),
+    url("https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.eyebrow {
+  color: var(--gold);
+
+  font-size: 10px;
+
+  letter-spacing: 4px;
+
+  font-weight: 500;
+
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: clamp(55px, 8vw, 100px);
+
+  font-weight: 500;
+
+  line-height: 0.92;
+
+  margin-bottom: 30px;
+}
+
+.hero h1 span {
+  display: block;
+
+  color: var(--gold);
+
+  font-style: italic;
+}
+
+.hero-text {
+  max-width: 520px;
+
+  color: #ccc;
+
+  font-size: 14px;
+
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+
+  gap: 15px;
+}
+
+/* =====================================
+           BUTTONS
+        ===================================== */
+
+.btn {
+  display: inline-block;
+
+  padding: 14px 27px;
+
+  font-size: 10px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1.5px;
+
+  transition: 0.3s;
+}
+
+.primary-btn {
+  background: var(--gold);
+
+  color: var(--black);
+}
+
+.primary-btn:hover {
+  background: var(--gold-light);
+
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  border: 1px solid #777;
+
+  color: white;
+}
+
+.secondary-btn:hover {
+  border-color: var(--gold);
+
+  color: var(--gold);
+}
+
+/* =====================================
+           COLLECTIONS
+        ===================================== */
+
+.collections {
+  padding: 110px 7%;
+
+  background: #111;
+}
+
+.section-heading {
+  max-width: 650px;
+
+  margin: 0 auto 60px;
+
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 58px;
+
+  font-weight: 500;
+
+  line-height: 1;
+
+  margin-bottom: 20px;
+}
+
+.section-heading p:last-child {
+  color: var(--gray);
+
+  font-size: 14px;
+}
+
+/* =====================================
+           CATEGORY GRID
+        ===================================== */
+
+.category-grid {
+  display: grid;
+
+  grid-template-columns: repeat(5, 1fr);
+
+  gap: 15px;
+
+  max-width: 1250px;
+
+  margin: auto;
+}
+
+.category {
+  height: 430px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  display: flex;
+
+  align-items: flex-end;
+
+  background: #181818;
+}
+
+.category img {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: 0.6s;
+}
+
+.category:hover img {
+  transform: scale(1.08);
+}
+
+.category::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(transparent 35%, rgba(0, 0, 0, 0.9));
+}
+
+.category-content {
+  position: relative;
+
+  z-index: 2;
+
+  padding: 25px;
+
+  width: 100%;
+}
+
+.category-number {
+  color: var(--gold);
+
+  font-size: 10px;
+
+  letter-spacing: 2px;
+}
+
+.category h3 {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 30px;
+
+  font-weight: 500;
+
+  margin: 5px 0;
+}
+
+.category a {
+  color: var(--gold);
+
+  font-size: 9px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1.5px;
+}
+
+/* =====================================
+           FEATURED PRODUCTS
+        ===================================== */
+
+.products {
+  padding: 110px 7%;
+
+  background: var(--black);
+}
+
+.product-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+
+  max-width: 1200px;
+
+  margin: auto;
+}
+
+.product-card {
+  background: var(--dark-light);
+
+  transition: 0.4s;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-image {
+  height: 390px;
+
+  overflow: hidden;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.product-card:hover img {
+  transform: scale(1.06);
+}
+
+.product-info {
+  padding: 25px;
+}
+
+.product-category {
+  color: var(--gold);
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 5px;
+}
+
+.product-info h3 {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 28px;
+
+  font-weight: 500;
+}
+
+.product-price {
+  color: #ddd;
+
+  margin: 5px 0 15px;
+
+  font-size: 13px;
+}
+
+.product-link {
+  color: var(--gold);
+
+  font-size: 10px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1.5px;
+}
+
+/* =====================================
+           BRAND STORY
+        ===================================== */
+
+.story {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  min-height: 650px;
+}
+
+.story-image {
+  min-height: 600px;
+
+  background: url("https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1200&q=85");
+
+  background-size: cover;
+
+  background-position: center;
+}
+
+.story-content {
+  padding: 90px 10%;
+
+  background: #161616;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+.story-content h2 {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 58px;
+
+  font-weight: 500;
+
+  line-height: 1;
+
+  margin-bottom: 25px;
+}
+
+.story-content p:not(.eyebrow) {
+  color: #aaa;
+
+  font-size: 14px;
+
+  margin-bottom: 20px;
+}
+
+.story-link {
+  margin-top: 15px;
+
+  color: var(--gold);
+
+  font-size: 10px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1.5px;
+}
+
+/* =====================================
+           CONTACT
+        ===================================== */
+
+.contact {
+  padding: 120px 7%;
+
+  text-align: center;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.95)),
+    url("https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1800&q=85");
+
+  background-size: cover;
+
+  background-position: center;
+}
+
+.contact-content {
+  max-width: 750px;
+
+  margin: auto;
+}
+
+.contact h2 {
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: 58px;
+
+  font-weight: 500;
+
+  line-height: 1;
+
+  margin-bottom: 20px;
+}
+
+.contact-description {
+  color: #aaa;
+
+  font-size: 14px;
+
+  max-width: 550px;
+
+  margin: 0 auto 40px;
+}
+
+.contact-details {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 60px;
+
+  margin-bottom: 40px;
+}
+
+.contact-details span {
+  display: block;
+
+  color: var(--gold);
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+}
+
+.contact-details p {
+  color: #ddd;
+
+  font-size: 13px;
+}
+
+/* =====================================
+           FOOTER
+        ===================================== */
+
+footer {
+  padding: 60px 7% 30px;
+
+  text-align: center;
+
+  background: #080808;
+
+  border-top: 1px solid rgba(201, 162, 39, 0.2);
+}
+
+.footer-logo {
+  font-family: "Cormorant Garamond", serif;
+
+  color: var(--gold);
+
+  font-size: 30px;
+
+  letter-spacing: 3px;
+}
+
+.footer-logo span {
+  display: block;
+
+  font-family: "Montserrat", sans-serif;
+
+  font-size: 8px;
+
+  letter-spacing: 5px;
+
+  color: white;
+}
+
+.footer-description {
+  color: #777;
+
+  font-size: 12px;
+
+  margin: 10px 0 25px;
+}
+
+.social-links {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+
+  margin-bottom: 35px;
+}
+
+.social-links a {
+  color: #999;
+
+  font-size: 10px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.social-links a:hover {
+  color: var(--gold);
+}
+
+.copyright {
+  border-top: 1px solid #222;
+
+  padding-top: 25px;
+
+  color: #555;
+
+  font-size: 10px;
+}
+
+/* =====================================
+           RESPONSIVE DESIGN
+        ===================================== */
+
+@media (max-width: 1000px) {
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .category:nth-child(4),
+  .category:nth-child(5) {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar nav {
+    display: none;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image {
+    min-height: 450px;
+  }
+
+  .contact-details {
+    flex-direction: column;
+
+    gap: 20px;
+  }
+}
+
+@media (max-width: 550px) {
+  .hero {
+    min-height: 85vh;
+
+    padding: 60px 7%;
+  }
+
+  .hero h1 {
+    font-size: 58px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .collections,
+  .products {
+    padding: 80px 6%;
+  }
+
+  .section-heading h2,
+  .story-content h2,
+  .contact h2 {
+    font-size: 45px;
+  }
+
+  .category-grid,
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category {
+    height: 400px;
+  }
+
+  .product-image {
+    height: 400px;
+  }
+
+  .story-content {
+    padding: 70px 8%;
+  }
+}

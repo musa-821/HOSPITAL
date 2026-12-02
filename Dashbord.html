@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard · Amani General Hospital</title>
+ <link rel="stylesheet" href="Base.css">
+  <link rel="stylesheet" href="Layout.css">
+  <link rel="stylesheet" href="Component.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">Amani General</span>
+      </div>
+      <nav class="sidebar__nav" aria-label="Main navigation">
+       <a href="Dashbord.html" class="sidebar__link">Dashboard</a>
+        <a href="Patient.html" class="sidebar__link">Patients</a>
+        <a href="Appointment.html" class="sidebar_link sidebar_link--active">Appointments</a>
+        <a href="Staff.html" class="sidebar__link">Staff</a>
+        <a href="Billing.html" class="sidebar__link">Billing</a>
+        <a href="Report.html" class="sidebar__link">Reports</a>
+      </nav>
+      <a href="index.html" class="sidebar__logout">Log out</a>
+    </aside>
+
+    <div class="app-main">
+
+      <header class="topbar">
+        <div>
+          <h1 class="topbar__title">Dashboard</h1>
+          <p class="topbar__subtitle">Wednesday, 3 June — Overview for today</p>
+        </div>
+        <div class="topbar__user">
+          <span class="topbar__user-name">Dr. Musa Hussein</span>
+          <span class="topbar__user-role">Administrator</span>
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <section class="summary-grid" aria-label="Key figures">
+          <article class="summary-card">
+            <span class="summary-card__label">Total patients</span>
+            <span class="summary-card__value">1,248</span>
+            <span class="summary-card__trend">+12 this week</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-card__label">Appointments today</span>
+            <span class="summary-card__value">32</span>
+            <span class="summary-card__trend">8 pending check-in</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-card__label">Doctors on duty</span>
+            <span class="summary-card__value">14</span>
+            <span class="summary-card__trend">of 21 total staff</span>
+          </article>
+          <article class="summary-card">
+            <span class="summary-card__label">Pending invoices</span>
+            <span class="summary-card__value">KES 186,400</span>
+            <span class="summary-card__trend">23 unpaid</span>
+          </article>
+        </section>
+
+        <section class="panel" aria-label="Recent activity">
+          <div class="panel__header">
+            <h2>Recent activity</h2>
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Patient</th>
+                <th>Action</th>
+                <th>Department</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>09:14</td>
+                <td>Grace Wanjiru</td>
+                <td>Appointment checked in</td>
+                <td>Outpatient</td>
+                <td><span class="status-badge status-badge--ok">Completed</span></td>
+              </tr>
+              <tr>
+                <td>09:02</td>
+                <td>Peter Otieno</td>
+                <td>New patient registered</td>
+                <td>Records</td>
+                <td><span class="status-badge status-badge--ok">Completed</span></td>
+              </tr>
+              <tr>
+                <td>08:47</td>
+                <td>Fatuma Ali</td>
+                <td>Invoice generated — KES 4,200</td>
+                <td>Billing</td>
+                <td><span class="status-badge status-badge--warn">Unpaid</span></td>
+              </tr>
+              <tr>
+                <td>08:30</td>
+                <td>Samuel Mwangi</td>
+                <td>Appointment booked with Dr. Kiptoo</td>
+                <td>Cardiology</td>
+                <td><span class="status-badge status-badge--pending">Scheduled</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <span class="brand-mark">AG</span>
+          <span>Amani General Hospital</span>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms of use</a>
+          <a href="#">Contact IT support</a>
+        </nav>
+        <p class="site-footer__emergency">Emergency line: +254 700 000 111</p>
+        <p class="site-footer__copyright">&copy; 2026 Amani General Hospital. All rights reserved.</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>

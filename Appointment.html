@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointments · Amani General Hospital</title>
+  <link rel="stylesheet" href="Base.css">
+  <link rel="stylesheet" href="Layout.css">
+  <link rel="stylesheet" href="Component.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">Amani General</span>
+      </div>
+      <nav class="sidebar__nav" aria-label="Main navigation">
+        <a href="Dashbord.html" class="sidebar__link">Dashboard</a>
+        <a href="Patient.html" class="sidebar__link">Patients</a>
+        <a href="Appointment.html" class="sidebar_link sidebar_link--active">Appointments</a>
+        <a href="Staff.html" class="sidebar__link">Staff</a>
+        <a href="Billing.html" class="sidebar__link">Billing</a>
+        <a href="Report.html" class="sidebar__link">Reports</a>
+      </nav>
+      <a href="index.html" class="sidebar__logout">Log out</a>
+    </aside>
+
+    <div class="app-main">
+
+      <header class="topbar">
+        <div>
+          <h1 class="topbar__title">Appointments</h1>
+          <p class="topbar__subtitle">32 scheduled today</p>
+        </div>
+        <div class="topbar__user">
+          <span class="topbar__user-name">Dr. Musa Hussein</span>
+          <span class="topbar__user-role">Administrator</span>
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <section class="panel" aria-label="Book new appointment">
+          <div class="panel__header">
+            <h2>New appointment</h2>
+          </div>
+          <form class="inline-form">
+            <div class="form-field">
+              <label for="a-patient">Patient</label>
+              <input type="text" id="a-patient" name="a-patient" placeholder="Search patient...">
+            </div>
+            <div class="form-field">
+              <label for="a-doctor">Doctor</label>
+              <select id="a-doctor" name="a-doctor">
+                <option value="">Select doctor</option>
+                <option>Dr. John Kiptoo — Cardiology</option>
+                <option>Dr. Lucy Chebet — Pediatrics</option>
+                <option>Dr. Musa Abdi — General Medicine</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="a-date">Date</label>
+              <input type="date" id="a-date" name="a-date">
+            </div>
+            <div class="form-field">
+              <label for="a-time">Time</label>
+              <input type="time" id="a-time" name="a-time">
+            </div>
+            <div class="form-field form-field--action">
+              <button type="submit" class="btn btn--primary">Book appointment</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel" aria-label="Appointment list">
+          <div class="panel__header">
+            <h2>Schedule</h2>
+            <nav class="tab-group" aria-label="Filter appointments">
+              <a href="#" class="tab tab--active">Today</a>
+              <a href="#" class="tab">Upcoming</a>
+              <a href="#" class="tab">Past</a>
+            </nav>
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Patient</th>
+                <th>Doctor</th>
+                <th>Department</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>09:00</td>
+                <td>Grace Wanjiru</td>
+                <td>Dr. Musa Abdi</td>
+                <td>General Medicine</td>
+                <td><span class="status-badge status-badge--ok">Checked in</span></td>
+                <td><a href="#" class="table-link">Details</a></td>
+              </tr>
+              <tr>
+                <td>09:30</td>
+                <td>Samuel Mwangi</td>
+                <td>Dr. John Kiptoo</td>
+                <td>Cardiology</td>
+                <td><span class="status-badge status-badge--pending">Scheduled</span></td>
+                <td><a href="#" class="table-link">Details</a></td>
+              </tr>
+              <tr>
+                <td>10:15</td>
+                <td>Baby Achieng (guardian: Wanjala)</td>
+                <td>Dr. Lucy Chebet</td>
+                <td>Pediatrics</td>
+                <td><span class="status-badge status-badge--pending">Scheduled</span></td>
+                <td><a href="#" class="table-link">Details</a></td>
+              </tr>
+              <tr>
+                <td>11:00</td>
+                <td>Fatuma Ali</td>
+                <td>Dr. Musa Abdi</td>
+                <td>General Medicine</td>
+                <td><span class="status-badge status-badge--warn">Cancelled</span></td>
+                <td><a href="#" class="table-link">Details</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <span class="brand-mark">AG</span>
+          <span>Amani General Hospital</span>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms of use</a>
+          <a href="#">Contact IT support</a>
+        </nav>
+        <p class="site-footer__emergency">Emergency line: +254 700 000 111</p>
+        <p class="site-footer__copyright">&copy; 2026 Amani General Hospital. All rights reserved.</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>

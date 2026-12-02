@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff · Amani General Hospital</title>
+   <link rel="stylesheet" href="Base.css">
+  <link rel="stylesheet" href="Layout.css">
+  <link rel="stylesheet" href="Component.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">Amani General</span>
+      </div>
+      <nav class="sidebar__nav" aria-label="Main navigation">
+     <a href="Dashbord.html" class="sidebar__link">Dashboard</a>
+        <a href="Patient.html" class="sidebar__link">Patients</a>
+        <a href="Appointment.html" class="sidebar_link sidebar_link--active">Appointments</a>
+        <a href="Staff.html" class="sidebar__link">Staff</a>
+        <a href="Billing.html" class="sidebar__link">Billing</a>
+        <a href="Report.html" class="sidebar__link">Reports</a>
+      </nav>
+      <a href="index.html" class="sidebar__logout">Log out</a>
+    </aside>
+
+    <div class="app-main">
+
+      <header class="topbar">
+        <div>
+          <h1 class="topbar__title">Staff</h1>
+          <p class="topbar__subtitle">21 members across 6 departments</p>
+        </div>
+        <div class="topbar__user">
+          <span class="topbar__user-name">Dr. Musa Hussein</span>
+          <span class="topbar__user-role">Administrator</span>
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <section class="panel" aria-label="Staff directory">
+          <div class="panel__header">
+            <h2>Directory</h2>
+            <button type="button" class="btn btn--primary">Add staff member</button>
+          </div>
+
+          <div class="staff-grid">
+
+            <article class="staff-card">
+              <div class="staff-card__avatar">JK</div>
+              <h3 class="staff-card__name">Dr. John Kiptoo</h3>
+              <p class="staff-card__role">Cardiology</p>
+              <span class="status-badge status-badge--ok">On duty</span>
+            </article>
+
+            <article class="staff-card">
+              <div class="staff-card__avatar">LC</div>
+              <h3 class="staff-card__name">Dr. Lucy Chebet</h3>
+              <p class="staff-card__role">Pediatrics</p>
+              <span class="status-badge status-badge--ok">On duty</span>
+            </article>
+
+            <article class="staff-card">
+              <div class="staff-card__avatar">MA</div>
+              <h3 class="staff-card__name">Dr. Musa Abdi</h3>
+              <p class="staff-card__role">General Medicine</p>
+              <span class="status-badge status-badge--ok">On duty</span>
+            </article>
+
+            <article class="staff-card">
+              <div class="staff-card__avatar">RN</div>
+              <h3 class="staff-card__name">Ruth Nyambura</h3>
+              <p class="staff-card__role">Head Nurse, Outpatient</p>
+              <span class="status-badge status-badge--ok">On duty</span>
+            </article>
+
+            <article class="staff-card">
+              <div class="staff-card__avatar">TO</div>
+              <h3 class="staff-card__name">Dr. Tom Odhiambo</h3>
+              <p class="staff-card__role">Orthopedics</p>
+              <span class="status-badge status-badge--warn">Off duty</span>
+            </article>
+
+            <article class="staff-card">
+              <div class="staff-card__avatar">SK</div>
+              <h3 class="staff-card__name">Sarah Kamau</h3>
+              <p class="staff-card__role">Front Desk</p>
+              <span class="status-badge status-badge--ok">On duty</span>
+            </article>
+
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <span class="brand-mark">AG</span>
+          <span>Amani General Hospital</span>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms of use</a>
+          <a href="#">Contact IT support</a>
+        </nav>
+        <p class="site-footer__emergency">Emergency line: +254 700 000 111</p>
+        <p class="site-footer__copyright">&copy; 2026 Amani General Hospital. All rights reserved.</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>

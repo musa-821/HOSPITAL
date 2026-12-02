@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patients · Amani General Hospital</title>
+ <link rel="stylesheet" href="Base.css">
+  <link rel="stylesheet" href="Layout.css">
+  <link rel="stylesheet" href="Component.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <aside class="sidebar">
+      <div class="sidebar__brand">
+        <span class="brand-mark">AG</span>
+        <span class="brand-name">Amani General</span>
+      </div>
+      <nav class="sidebar__nav" aria-label="Main navigation">
+       <a href="Dashbord.html" class="sidebar__link">Dashboard</a>
+        <a href="Patient.html" class="sidebar__link">Patients</a>
+        <a href="Appointment.html" class="sidebar_link sidebar_link--active">Appointments</a>
+        <a href="Staff.html" class="sidebar__link">Staff</a>
+        <a href="Billing.html" class="sidebar__link">Billing</a>
+        <a href="Report.html" class="sidebar__link">Reports</a>
+      </nav>
+      <a href="index.html" class="sidebar__logout">Log out</a>
+    </aside>
+
+    <div class="app-main">
+
+      <header class="topbar">
+        <div>
+          <h1 class="topbar__title">Patients</h1>
+          <p class="topbar__subtitle">1,248 records</p>
+        </div>
+        <div class="topbar__user">
+          <span class="topbar__user-name">Dr. Musa Hussein</span>
+          <span class="topbar__user-role">Administrator</span>
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        <section class="panel" aria-label="Add new patient">
+          <div class="panel__header">
+            <h2>Add new patient</h2>
+          </div>
+          <form class="inline-form">
+            <div class="form-field">
+              <label for="p-name">Full name</label>
+              <input type="text" id="p-name" name="p-name" placeholder="Jane Muthoni">
+            </div>
+            <div class="form-field">
+              <label for="p-age">Age</label>
+              <input type="number" id="p-age" name="p-age" placeholder="34">
+            </div>
+            <div class="form-field">
+              <label for="p-gender">Gender</label>
+              <select id="p-gender" name="p-gender">
+                <option value="">Select</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="p-contact">Contact</label>
+              <input type="tel" id="p-contact" name="p-contact" placeholder="07XX XXX XXX">
+            </div>
+            <div class="form-field form-field--action">
+              <button type="submit" class="btn btn--primary">Add patient</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel" aria-label="Patient records">
+          <div class="panel__header">
+            <h2>All patients</h2>
+            <input type="search" class="search-input" placeholder="Search by name or ID...">
+          </div>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Contact</th>
+                <th>Last visit</th>
+                <th>Status</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>PT-1042</td>
+                <td>Grace Wanjiru</td>
+                <td>29</td>
+                <td>Female</td>
+                <td>0712 345 678</td>
+                <td>3 Jun 2026</td>
+                <td><span class="status-badge status-badge--ok">Active</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+              <tr>
+                <td>PT-1041</td>
+                <td>Peter Otieno</td>
+                <td>52</td>
+                <td>Male</td>
+                <td>0722 987 654</td>
+                <td>3 Jun 2026</td>
+                <td><span class="status-badge status-badge--ok">Active</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+              <tr>
+                <td>PT-1040</td>
+                <td>Fatuma Ali</td>
+                <td>41</td>
+                <td>Female</td>
+                <td>0733 112 233</td>
+                <td>2 Jun 2026</td>
+                <td><span class="status-badge status-badge--pending">Admitted</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+              <tr>
+                <td>PT-1039</td>
+                <td>Samuel Mwangi</td>
+                <td>67</td>
+                <td>Male</td>
+                <td>0700 445 566</td>
+                <td>30 May 2026</td>
+                <td><span class="status-badge status-badge--warn">Discharged</span></td>
+                <td><a href="#" class="table-link">View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <span class="brand-mark">AG</span>
+          <span>Amani General Hospital</span>
+        </div>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms of use</a>
+          <a href="#">Contact IT support</a>
+        </nav>
+        <p class="site-footer__emergency">Emergency line: +254 700 000 111</p>
+        <p class="site-footer__copyright">&copy; 2026 Amani General Hospital. All rights reserved.</p>
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>
